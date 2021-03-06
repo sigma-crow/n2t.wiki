@@ -8,5 +8,5 @@
 <p>
 
 - [1차](https://github.com/sigma-crow/n2t/wiki/1%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [2차]()
+- [2차](https://github.com/sigma-crow/n2t/wiki/2%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </p>
