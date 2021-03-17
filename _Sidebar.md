@@ -22,4 +22,15 @@
 
 </p>
 </details>
+<details>
+<summary> 2주차 </summary>
+<p>
+
+- [6차](https://github.com/sigma-crow/n2t/wiki/6%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+
+</p>
+</details>
+
+
 
