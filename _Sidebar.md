@@ -37,7 +37,7 @@
 <p>
 
 - [8차](https://github.com/sigma-crow/n2t/wiki/8%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
+- [9차](https://github.com/sigma-crow/n2t/wiki/9%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 
 </p>
