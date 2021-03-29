@@ -1,6 +1,7 @@
 ### Documents
 * [Ground Rules](https://github.com/sigma-crow/n2t/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 * [Usecase](https://github.com/sigma-crow/n2t/wiki/Usecase)
+* [Requirements Specification](https://github.com/sigma-crow/n2t/wiki/Requirements-specification)
 ### 회의록
 
 <details>
