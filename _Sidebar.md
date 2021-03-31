@@ -2,6 +2,8 @@
 * [Ground Rules](https://github.com/sigma-crow/n2t/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 * [Usecase](https://github.com/sigma-crow/n2t/wiki/Usecase)
 * [Requirements Specification](https://github.com/sigma-crow/n2t/wiki/Requirements-specification)
+* [Backlog](https://docs.google.com/spreadsheets/u/1/d/1tRDhWGoTO4ka3nAYuPAoZuNg4CDbVp4MCenHw5Uieaw/edit?usp=sharing)
+* [목업](https://www.figma.com/file/OMl5BLbuvMRChZp0wQs7jN/Untitled?node-id=0%3A1)
 ### 회의록
 
 <details>
