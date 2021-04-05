@@ -60,8 +60,8 @@
 <details>
 <summary> 6주차 </summary>
 <p>
-- [13차]()
-- [14차]()
+- [13차](https://)
+- [14차](https://)
 
 </p>
 </details>
