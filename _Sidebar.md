@@ -70,4 +70,4 @@
 
 
 ### 학습 사항
-
+* [Git Flow](https://github.com/sigma-crow/n2t/wiki/Git-Flow)
