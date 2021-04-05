@@ -60,8 +60,9 @@
 <details>
 <summary> 6주차 </summary>
 <p>
-- [13차](https://)
-- [14차](https://)
+
+- [13차](https://github.com/sigma-crow/n2t/wiki)
+- [14차](https://github.com/sigma-crow/n2t/wiki)
 
 </p>
 </details>
