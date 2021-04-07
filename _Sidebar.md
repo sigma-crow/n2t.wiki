@@ -62,7 +62,7 @@
 <p>
 
 - [13차](https://github.com/sigma-crow/n2t/wiki/13%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- [14차](https://github.com/sigma-crow/n2t/wiki)
+- [14차](https://github.com/sigma-crow/n2t/wiki/14%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </p>
 </details>
