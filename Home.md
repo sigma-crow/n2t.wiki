@@ -49,7 +49,7 @@
 | :----: | :----: | :----: | :----: | :----: | :----: | :----: |
 |        |        |        |        |        |        |   1    |
 |   2    |   3    |   [4](https://github.com/sigma-crow/n2t/wiki/21%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(21차)    |   [5](https://github.com/sigma-crow/n2t/wiki/22%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(22차)    |   6    |   [7](https://github.com/sigma-crow/n2t/wiki/23%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(23차)    |   [8](https://github.com/sigma-crow/n2t/wiki/24%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(24차)    |
-|   9    |   10   |   11   |   12   |   13   |   14   |   15   |
+|   9    |   [10](https://github.com/sigma-crow/n2t/wiki/25%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(25차)   |   11   |   12   |   13   |   14   |   15   |
 |   16   |   17   |   18   |   19   |   20   |   21   |   22   |
 |   23   |   24   |   25   |   26   |   27   |   28   |   29   |
 |   30   |   31   |        |        |        |        |        |
