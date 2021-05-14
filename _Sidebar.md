@@ -114,6 +114,7 @@
 - [26차](https://github.com/sigma-crow/n2t/wiki/26%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [27차](https://github.com/sigma-crow/n2t/wiki/27%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [28차](https://github.com/sigma-crow/n2t/wiki/28%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [29차](https://github.com/sigma-crow/n2t/wiki/29%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 
 </p>
