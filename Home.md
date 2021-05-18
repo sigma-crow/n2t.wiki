@@ -51,7 +51,7 @@
 |        |        |        |        |        |        |   1    |
 |   2    |   3    |   [4](https://github.com/sigma-crow/n2t/wiki/21%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(21차)    |   [5](https://github.com/sigma-crow/n2t/wiki/22%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(22차)    |   6    |   [7](https://github.com/sigma-crow/n2t/wiki/23%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(23차)    |   [8](https://github.com/sigma-crow/n2t/wiki/24%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(24차)    |
 |   9    |   [10](https://github.com/sigma-crow/n2t/wiki/25%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(25차)   |   [11](https://github.com/sigma-crow/n2t/wiki/26%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(26차)   |   [12](https://github.com/sigma-crow/n2t/wiki/27%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(27차)   |   [13](https://github.com/sigma-crow/n2t/wiki/28%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(28차)   |   [14](https://github.com/sigma-crow/n2t/wiki/29%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(29차)   |   [15](https://github.com/sigma-crow/n2t/wiki/30%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(30차)   |
-|   16   |   17   |   18   |   19   |   20   |   21   |   22   |
+|   16   |   17   |   [18](https://github.com/sigma-crow/n2t/wiki/31%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(31차)   |   19   |   20   |   21   |   22   |
 |   23   |   24   |   25   |   26   |   27   |   28   |   29   |
 |   30   |   31   |        |        |        |        |        |
 
