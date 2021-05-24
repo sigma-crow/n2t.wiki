@@ -1,5 +1,4 @@
-# API
-## 목차 
+# 목차 
 - [auth](#auth)
 	- [login](#login)
 	- [logout](#logout)
