@@ -5,6 +5,8 @@
 * [Backlog](https://docs.google.com/spreadsheets/u/1/d/1tRDhWGoTO4ka3nAYuPAoZuNg4CDbVp4MCenHw5Uieaw/edit?usp=sharing)
 * [mockup](https://www.figma.com/file/OMl5BLbuvMRChZp0wQs7jN/Untitled?node-id=0%3A1)
 * [DB Design](https://github.com/sigma-crow/n2t/wiki/DB-design)
+* [API](https://github.com/sigma-crow/n2t/wiki/API)
+
 
 ### 학습 사항
 * [Git Flow](https://github.com/sigma-crow/n2t/wiki/Git-Flow)
