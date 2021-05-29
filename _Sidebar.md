@@ -142,6 +142,7 @@
 - [36차](https://github.com/sigma-crow/n2t/wiki/36%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [37차](https://github.com/sigma-crow/n2t/wiki/37%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [38차](https://github.com/sigma-crow/n2t/wiki/38%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [39차](https://github.com/sigma-crow/n2t/wiki/39차-회의록)
 </p>
 </details>
 
