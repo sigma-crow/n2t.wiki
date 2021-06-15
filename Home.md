@@ -56,3 +56,12 @@
 |   [23](https://github.com/sigma-crow/n2t/wiki/35%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(35차)   |   [24](https://github.com/sigma-crow/n2t/wiki/36%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(36차)   |   [25](https://github.com/sigma-crow/n2t/wiki/37%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(37차)   |   [26](https://github.com/sigma-crow/n2t/wiki/38%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(38차)   |   27   |   [28](https://github.com/sigma-crow/n2t/wiki/39차-회의록)(39차)   |   [29](https://github.com/sigma-crow/n2t/wiki/40차-회의록)(40차)   |
 |   30   |   [31](https://github.com/sigma-crow/n2t/wiki/41%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)(41차)   |        |        |        |        |        |
 
+6월
+| 일요일 | 월요일 | 화요일 | 수요일 | 목요일 | 금요일 | 토요일 |
+| :----: | :----: | :----: | :----: | :----: | :----: | :----: |
+|        |        |   [1](https://github.com/sigma-crow/n2t/wiki/42%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D) (42차)    |   2    |   3    |   4    |   5    |
+|   6    |   7    |   8    |   9    |   10   |   11   |   12   |
+|   13   |   14   |   15   |   16   |   17   |   18   |   19   |
+|   20   |   21   |   22   |   23   |   24   |   25   |   26   |
+|   27   |   28   |   29   |   30   |   30   |        |        |
+
