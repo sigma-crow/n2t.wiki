@@ -34,11 +34,10 @@
 | find-id | /auth/find-id|post| 아이디 찾기         |
 | find-pw | /auth/find-pw|post| 비밀번호 찾기(변경)  |
 | change-pw | /auth/change-pw|post| 비밀번호 변경  |
-| reg | /reg|post| 회원가입  |
+| reg ✅| /reg|post| 회원가입  |
 | reg-e-mail | /reg/email|get| e-mail 인증 |
-| reg-e-mail-dup | /reg/emaildup|post| e-mail 중복 검사  |
-| reg-name | /reg/namedup|post| 이름 중복 검사  |
-| reg-id-dup | /reg/iddup|post| 아이디 중복 검사 |
+| reg-e-mail-dup ✅| /reg/emaildup|post| e-mail 중복 검사  |
+| reg-id-dup ✅| /reg/iddup|post| 아이디 중복 검사 |
 
 ### login
 - req
