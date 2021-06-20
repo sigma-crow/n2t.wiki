@@ -163,6 +163,6 @@
 - [44차](https://github.com/sigma-crow/n2t/wiki/44%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [45차](https://github.com/sigma-crow/n2t/wiki/45%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [46차](https://github.com/sigma-crow/n2t/wiki/46%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
+- [47차](https://github.com/sigma-crow/n2t/wiki/47%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </p>
 </details>
