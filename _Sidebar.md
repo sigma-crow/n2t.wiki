@@ -170,8 +170,6 @@
 <details>
 <summary> 방학1주차 </summary>
 <p>
-- [1차](https://github.com/sigma-crow/n2t/wiki/%EB%B0%A9%ED%95%99-1%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D#%EC%8B%9C%ED%97%98%EC%B1%84%EC%A0%90-%ED%8E%98%EC%9D%B4%EC%A7%80)
-
 - [1차](https://github.com/sigma-crow/n2t/wiki/%EB%B0%A9%ED%95%99-1%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 </p>
